@@ -4,7 +4,7 @@
 
 # About
 
-## Hi am a Human
+## Hi am NexChannel
 
 I am just a student who always wants to learn new things.
 
