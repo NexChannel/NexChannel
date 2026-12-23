@@ -14,6 +14,7 @@ I am passionate about technology, programming, and exploring new things.
 
 ## Links
 
+https://github.com/NexChannel
 <!--
 **NexChannel/NexChannel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
